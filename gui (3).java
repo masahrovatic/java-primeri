@@ -3,6 +3,7 @@ import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.util.ArrayList;
 
+
 public class MizaGUI extends JFrame {
 
     private ArrayList<Steklenica> seznam = new ArrayList<>();

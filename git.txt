@@ -1,0 +1,11 @@
+ustvari repozitorij
+git init -b main
+
+ustvari github repozitorij
+gh repo create IME-PROJEKTA --public --source=. --remote=origin --push
+
+git status
+git add . 
+git commit -m "comment"
+
+git push
